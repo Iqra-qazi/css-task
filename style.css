@@ -1,0 +1,152 @@
+@font-face {
+    font-family: bitter;
+    src: url(fonts/Bitter-Italic-VariableFont_wght.ttf)
+}
+
+.one {
+    background-color: #00A8CC;
+    height: 550px;
+    width: 480px;
+    align-self: center;
+    border: 5px solid #FF6B6B;
+    border-radius: 18px;
+    padding: 30px;
+
+    box-shadow: 8px 8px 15px #FEC7C8;
+    vertical-align: top;
+    margin: 15px;
+}
+
+h1 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #007DA6;
+    margin: ;
+    text-decoration: underline;
+    text-shadow: 5px 4px 4px #A4968E;
+    font-size: 70px;
+    font-style: italic;
+    text-transform: capitalize;
+    transition: 3s;
+    cursor: pointer;
+ transform: scale(1.2) ;
+ background-color: bisque;
+
+}
+
+h1:hover {
+    width: ;
+    color: #D36981;
+    font-weight: bold;
+    font-size: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 3s;
+    transform: ;
+
+}
+
+body {
+    background-color: #D3F2F4;
+}
+
+.two {
+    background-color: #FFC7C8;
+    height: 550px;
+    width: 480px;
+    align-self: center;
+    border-radius: 18px;
+    padding: 30px;
+
+    border: 5px solid #FF6B6B;
+    box-shadow: 8px 8px 15px #FEC7C8;
+    vertical-align: top;
+    margin: 15px;
+
+
+}
+
+
+.three {
+    background-color: #AD446D;
+    height: 550px;
+    width: 480px;
+    align-self: center;
+    border-radius: 18px;
+    padding: 30px;
+    vertical-align: top;
+    margin: 15px;
+    border: 5px solid #FF6B6B;
+    display: inline-block;
+    box-shadow: 8px 8px 15px #FEC7C8;
+
+}
+
+div {
+    display: inline-block;
+}
+
+div:hover {
+    cursor: pointer;
+    color: rgb(228, 159, 10);
+    transition: border-color 2s;
+
+}
+
+.p1 {
+    font-family: bitter;
+    font-weight: 700;
+    color: black;
+    font-size: 500;
+    transition: 5s;
+    
+    ;
+
+
+}
+
+.p1:hover {
+    color: #e77e7e;
+    font-size: large;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 500;
+    transition: 5s;
+    background-color:#a37d86;
+    
+}
+
+.p2 {
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    color: #000;
+    font-size: 500;
+    transition: 2s color: #FF6B6B;
+}
+.p3 {
+    font-size: larger;
+font-style: italic;
+    font-weight: 700;
+    color: #000;
+    font-size: 500;
+    transition: 5s;
+    background-color: #AD446D;
+    
+}
+.p2:hover{
+    font-size: larger;
+    font-style: italic;
+    font-weight: 900;
+    flex-wrap: wrap;
+    color: #ca4848;
+    background-color: #d1516f;
+    transition: 5s;
+}
+.p3:hover{
+      font-size: larger;
+    font-style: italic;
+    font-weight: 700;
+    flex-wrap: wrap;
+    color: #d44570;
+    transition: 5s;
+    background-color: rgb(223, 130, 130);
+}
